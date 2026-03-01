@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+*.bat
+C:\TEMP\
